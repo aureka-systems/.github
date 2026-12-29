@@ -39,9 +39,9 @@ Public websites from Aureka Systems.
 
 | Project | What it does | Status |
 | --- | --- | --- |
-| [aureka.at](https://github.com/aurekasystems/aureka.at) | Aureka’s corporate website. | [Live site](https://aureka.at/) |
-| [aureka.photos landing page](https://github.com/aurekasystems/aureka.photos) | The public landing page for aureka.photos. | [Live site](https://aureka.photos/) |
-| [aureka.space](https://github.com/aurekasystems/aureka.space) | The Aureka Space website. | [Live site](https://aureka.space/) |
+| [aureka.at](https://github.com/aureka-systems/aureka.at) | Aureka’s corporate website. | [Live site](https://aureka.at/) |
+| [aureka.photos landing page](https://github.com/aureka-systems/aureka.photos) | The public landing page for aureka.photos. | [Live site](https://aureka.photos/) |
+| [aureka.space](https://github.com/aureka-systems/aureka.space) | The Aureka Space website. | [Live site](https://aureka.space/) |
 
 ## aureka.photos
 
@@ -53,7 +53,7 @@ A photo library and backup service built on Immich.
 
 | Project | What it does | Status |
 | --- | --- | --- |
-| [Landing page](https://github.com/aurekasystems/aureka.photos) | The public landing page for aureka.photos. | [Live site](https://aureka.photos/) |
-| [Photon](https://github.com/aurekasystems/photon) | The Immich fork that powers aureka.photos. | In development |
+| [Landing page](https://github.com/aureka-systems/aureka.photos) | The public landing page for aureka.photos. | [Live site](https://aureka.photos/) |
+| [Photon](https://github.com/aureka-systems/photon) | The Immich fork that powers aureka.photos. | In development |
 
 -->
